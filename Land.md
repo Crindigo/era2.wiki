@@ -2,6 +2,8 @@ Potentially allow for several locations, each with a 50x50 or some other number 
 
 Starting out, each location has a limited number of grids unlocked for building. Unlocking each square requires different resources depending on the location type. On Earth, this could be manpower/stamina/food. In space this could be titanium/glass/oxygen. Unlocking a square requires at least one unlocked square as a border.
 
+Thinking about removing the map and going to a flat number instead. Less hassle, less chance of frame lag, easier to port to mobile at some point.
+
 ## Structure Examples
 
 **Town Center:** Size = 4x4. Basic crafting done here. Supports population of 4.
@@ -13,3 +15,13 @@ Starting out, each location has a limited number of grids unlocked for building.
 **Medium Farm:** Size = 2x2. Holds 20 crops.
 
 **Large Farm:** Size = 3x3. Holds 50 crops. More upgrade opportunities like irrigation system, auto fertilizing, auto harvesting.
+
+## Resource Transfer
+
+Solid items can transfer with vehicles like wagons, trains, trucks, aircraft, and ships (if city has ocean access).
+
+Fluids can transfer with vehicles like the above, but also with pipelines.
+
+Vehicles require a depot constructed in both the sending and receiving city, along with constructing the vehicle itself. Depots can support a certain number of vehicles, and each vehicle requires a citizen to operate. Trading Post = Wagons, Train Station, Distribution Center = Trucks, Airport, Port.
+
+Sending out a vehicles requires a citizen, and some amount of fuel depending on distance. This could be horse feed, gasoline, jet fuel, coal, etc. Vehicles have different capacity and travel speed.
