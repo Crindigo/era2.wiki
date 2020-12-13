@@ -25,3 +25,7 @@ Fluids can transfer with vehicles like the above, but also with pipelines.
 Vehicles require a depot constructed in both the sending and receiving city, along with constructing the vehicle itself. Depots can support a certain number of vehicles, and each vehicle requires a citizen to operate. Trading Post = Wagons, Train Station, Distribution Center = Trucks, Airport, Port.
 
 Sending out a vehicles requires a citizen, and some amount of fuel depending on distance. This could be horse feed, gasoline, jet fuel, coal, etc. Vehicles have different capacity and travel speed.
+
+## Power Transfer
+
+Certain types of energy such as heat and kinetic cannot be transferred across cities. It will need to be converted into electrical power and shared via substations (which are upgradeable). Electrical power generation could use a coal-fired boiler to turn water into steam, a turbine to turn steam into kinetic power, a generator to turn kinetic into electrical power, and a condenser to turn steam back into water.
