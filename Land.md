@@ -4,6 +4,10 @@ Starting out, each location has a limited number of grids unlocked for building.
 
 Thinking about removing the map and going to a flat number instead. Less hassle, less chance of frame lag, easier to port to mobile at some point.
 
+## Exploration
+
+(rough idea) Send citizens on expeditions, returns locations with random properties set like distance, resource bonuses, ocean access, usable land size. Track this on a large grid that is not shown to the user, so distances can be calculated among all cities.
+ 
 ## Structure Examples
 
 **Town Center:** Size = 4x4. Basic crafting done here. Supports population of 4.
