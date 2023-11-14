@@ -1,6 +1,6 @@
 # Citizen
 
-Citizens are still kind of up for debate in my mind, clashes with the whole Factorio/Gregtech inspiration.
+Citizens are still kind of up for debate in my mind, clashes with the whole Factorio/Gregtech inspiration. Maybe we still have them but just as a number. The number of citizens affects research/knowledge, productivity, maybe have minimum citizen requirements for things. Could experiment with morale/health so building entertainment venues and hospitals add a multiplier.
 
 ```json
 {
